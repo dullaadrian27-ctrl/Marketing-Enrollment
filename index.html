@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Section 05 — Marketing + Enrollment | CEO Table Resource Library</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--pd:#3C3489;--pm:#6B68B8;--p:#9895D3;--pl:#EEEDFE;--g:#D09963;--gl:#FAF3E8;--gd:#A8742D;--w:#FFFFFF;--off:#F8F7FF;--ch:#2D2B3D;--gr:#6B6B8A;--lgt:#E8E7F5;--grn:#0F6E56;--grnl:#E1F5EE;--red:#B03030;--redl:#FFF0F0;--fd:'Playfair Display',serif;--fb:'DM Sans',sans-serif;--r:12px;--rs:8px;}
+*{box-sizing:border-box;margin:0;padding:0;}html{scroll-behavior:smooth;}body{font-family:var(--fb);background:var(--off);color:var(--ch);line-height:1.65;}
+.bar{position:sticky;top:0;z-index:200;background:var(--pd);padding:.65rem 2rem;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 20px rgba(60,52,137,.4);}
+.bar-brand{font-family:var(--fd);font-style:italic;color:var(--w);font-size:1rem;}.bar-brand span{color:var(--g);}
+.bar-r{display:flex;align-items:center;gap:.65rem;}
+.bar-prog{background:rgba(255,255,255,.1);border-radius:20px;padding:.28rem .8rem;font-size:.72rem;color:var(--w);font-weight:500;}.bar-prog strong{color:var(--g);}
+.btn-pdf{background:var(--g);color:var(--pd);border:none;border-radius:var(--rs);padding:.38rem .85rem;font-family:var(--fb);font-size:.74rem;font-weight:600;cursor:pointer;}.btn-pdf:hover{background:var(--gd);color:var(--w);}
+.hero{background:linear-gradient(135deg,var(--pd) 0%,var(--pm) 55%,var(--p) 100%);padding:3rem 2rem 2.5rem;text-align:center;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:-80px;right:-60px;width:300px;height:300px;background:radial-gradient(circle,rgba(208,153,99,.18) 0%,transparent 70%);pointer-events:none;}
+.h-eye{font-size:.67rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--g);margin-bottom:.55rem;}
+.h-title{font-family:var(--fd);font-style:italic;font-size:clamp(1.8rem,4vw,2.6rem);color:var(--w);line-height:1.2;margin-bottom:.55rem;}.h-title em{font-style:normal;color:var(--g);}
+.h-sub{font-size:.88rem;color:rgba(255,255,255,.7);max-width:520px;margin:0 auto 1.75rem;line-height:1.7;}
+.op-wrap{max-width:420px;margin:0 auto;}.op-row{display:flex;justify-content:space-between;font-size:.72rem;color:rgba(255,255,255,.6);margin-bottom:.4rem;}.op-row strong{color:var(--g);}
+.op-track{height:5px;background:rgba(255,255,255,.15);border-radius:10px;overflow:hidden;}.op-fill{height:100%;background:linear-gradient(90deg,var(--g),#F0C080);border-radius:10px;transition:width .5s;width:0%;}
+.nav-tabs{background:var(--w);border-bottom:2px solid var(--lgt);display:flex;overflow-x:auto;padding:0 1.5rem;position:sticky;top:52px;z-index:100;}
+.nav-tab{flex-shrink:0;padding:.85rem 1.1rem;font-size:.78rem;font-weight:500;color:var(--gr);border-bottom:2.5px solid transparent;cursor:pointer;transition:all .2s;white-space:nowrap;display:flex;align-items:center;gap:.4rem;}
+.nav-tab:hover{color:var(--pd);}.nav-tab.active{color:var(--pd);border-bottom-color:var(--pd);font-weight:600;}
+.nt-num{width:18px;height:18px;border-radius:50%;background:var(--pl);color:var(--pd);font-size:.62rem;font-weight:700;display:flex;align-items:center;justify-content:center;}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem 4rem;}.panel{display:none;}.panel.active{display:block;}
+.rc{background:var(--w);border-radius:var(--r);border:1px solid var(--lgt);box-shadow:0 2px 12px rgba(60,52,137,.06);margin-bottom:2rem;overflow:hidden;}
+.rch{background:var(--pl);padding:1.1rem 1.5rem;display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--lgt);}
+.rch-eye{font-size:.62rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--p);margin-bottom:3px;}
+.rch-title{font-family:var(--fd);font-size:1.2rem;font-weight:600;color:var(--pd);}
+.rch-desc{font-size:.82rem;color:var(--gr);margin-top:4px;line-height:1.5;}
+.rch-tag{flex-shrink:0;font-size:.62rem;font-weight:600;padding:3px 10px;border-radius:20px;background:var(--grnl);color:var(--grn);letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;}
+.lav{background:var(--pl);padding:.5rem 1.5rem;font-size:.64rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pd);border-top:1px solid var(--lgt);}
+.rcb{padding:1.5rem;}
+.callout{border:1.5px solid var(--g);border-radius:var(--rs);background:var(--gl);padding:.85rem 1.1rem;margin-bottom:1.1rem;}
+.cl{font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gd);margin-bottom:3px;}
+.callout p{font-size:.83rem;color:var(--gd);line-height:1.6;}
+.quote{background:var(--pd);border-radius:var(--rs);padding:1rem 1.25rem;margin-bottom:1.1rem;}
+.quote p{font-family:var(--fd);font-style:italic;color:var(--w);font-size:.9rem;line-height:1.6;}
+.qa{margin-top:.38rem;font-size:.63rem;color:var(--g);font-weight:600;}
+.fg{margin-bottom:1rem;}.fl{font-size:.66rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--p);display:block;margin-bottom:.35rem;}
+.fi,.ta{width:100%;border:1.5px solid var(--lgt);border-radius:var(--rs);padding:.5rem .8rem;font-family:var(--fb);font-size:.85rem;color:var(--ch);background:var(--off);outline:none;transition:all .2s;}
+.fi:focus,.ta:focus{border-color:var(--p);box-shadow:0 0 0 3px rgba(152,149,211,.14);background:var(--w);}
+.fi::placeholder,.ta::placeholder{color:#C0BEE0;}.ta{resize:vertical;min-height:52px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.75rem;}
+/* content calendar */
+.content-week{background:var(--off);border-radius:var(--rs);border:1px solid var(--lgt);padding:.85rem;margin-bottom:.65rem;}
+.cw-hdr{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pd);margin-bottom:.65rem;display:flex;align-items:center;justify-content:space-between;}
+.cw-badge{font-size:.62rem;font-weight:600;padding:2px 8px;border-radius:20px;}
+.cw-posts{display:flex;flex-direction:column;gap:.45rem;}
+.cw-post{display:grid;grid-template-columns:80px 1fr;gap:.65rem;align-items:start;}
+.cw-day{font-size:.75rem;font-weight:600;color:var(--p);padding-top:.3rem;}
+/* script box */
+.script-box{background:var(--off);border-left:3px solid var(--p);border-radius:0 var(--rs) var(--rs) 0;padding:.85rem 1rem;margin-bottom:.85rem;font-size:.84rem;color:var(--ch);line-height:1.75;}
+.script-box strong{color:var(--pd);}
+.script-box em{color:var(--gr);font-style:italic;}
+/* funnel */
+.funnel-step{display:flex;align-items:stretch;margin-bottom:6px;border-radius:var(--rs);overflow:hidden;}
+.fs-label{min-width:130px;background:var(--pd);color:var(--w);padding:.6rem .85rem;font-size:.78rem;font-weight:600;display:flex;align-items:center;}
+.fs-body{flex:1;background:var(--pl);padding:.6rem .85rem;font-size:.82rem;color:var(--ch);}
+.fs-metric{background:var(--gl);padding:.6rem .75rem;font-size:.82rem;font-weight:700;color:var(--gd);display:flex;align-items:center;white-space:nowrap;}
+.toast{position:fixed;bottom:1.5rem;right:1.5rem;background:var(--grn);color:var(--w);font-size:.78rem;font-weight:600;padding:.55rem 1.1rem;border-radius:20px;opacity:0;transform:translateY(8px);transition:all .3s;pointer-events:none;z-index:999;}.toast.show{opacity:1;transform:translateY(0);}
+footer{background:var(--pd);text-align:center;padding:1.1rem;font-size:.7rem;color:rgba(255,255,255,.4);}footer a{color:var(--g);text-decoration:none;}
+@media print{.bar,.nav-tabs,.btn-pdf,.toast{display:none!important;}.panel{display:block!important;}.hero{background:var(--pd)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}}
+@media(max-width:580px){.two,.three{grid-template-columns:1fr;}.wrap{padding:1.25rem 1rem 3rem;}.cw-post{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-brand">Consulting with <span>AJR</span></div>
+  <div class="bar-r">
+    <div class="bar-prog">Progress: <strong id="hdr-pct">0%</strong></div>
+    <button class="btn-pdf" onclick="window.print()">⬇ Save PDF</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="h-eye">CEO Table · Resource Library · Section 05</div>
+  <h1 class="h-title">Marketing + <em>Enrollment</em></h1>
+  <p class="h-sub">Family outreach templates, social content ideas, and your enrollment funnel. Fill your program with the right families — intentionally, not accidentally.</p>
+  <div class="op-wrap">
+    <div class="op-row"><span>Section completion</span><strong id="op-count">0 of 3 resources</strong></div>
+    <div class="op-track"><div class="op-fill" id="op-fill"></div></div>
+  </div>
+</section>
+
+<nav class="nav-tabs">
+  <div class="nav-tab active" onclick="show(0)"><span class="nt-num">1</span>Family Outreach Templates</div>
+  <div class="nav-tab" onclick="show(1)"><span class="nt-num">2</span>Social Content Planner</div>
+  <div class="nav-tab" onclick="show(2)"><span class="nt-num">3</span>Enrollment Funnel Tracker</div>
+</nav>
+
+<main class="wrap">
+
+<!-- RESOURCE 1: FAMILY OUTREACH -->
+<div class="panel active" id="p0">
+<div class="rc">
+  <div class="rch">
+    <div><div class="rch-eye">Resource 5.1 · Marketing + Enrollment</div><div class="rch-title">Family Outreach Templates</div><div class="rch-desc">Ready-to-send scripts for inquiry response, tour follow-up, waitlist management, and re-engagement. Customize your name and program — then use them every time.</div></div>
+    <div class="rch-tag">Always On</div>
+  </div>
+  <div class="rcb">
+    <div class="quote"><p>"Speed is your biggest enrollment advantage. Families who reach out to three programs enroll with the one that responds first — and responds like a human being, not an auto-reply."</p><div class="qa">— Aliya Johnson-Roberts, AJR Consulting</div></div>
+    <div class="two" style="margin-bottom:1.25rem;"><div class="fg" style="margin:0;"><label class="fl">My program name</label><input class="fi" type="text" placeholder="e.g. Sunshine Learning Center" data-key="ot-progname"></div><div class="fg" style="margin:0;"><label class="fl">My name (or enrollment contact)</label><input class="fi" type="text" placeholder="e.g. Ms. Tanya, Enrollment Coordinator" data-key="ot-myname"></div></div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Template 1 — First Response to a New Inquiry (within 2 hours)</div>
+    <div class="callout"><div class="cl">The rule</div><p>Families who submit an inquiry are usually reaching out to 2–3 programs at the same time. Your response time and warmth are your first competitive advantage. Respond within 2 hours during business hours. Within 24 hours on weekends.</p></div>
+    <div class="script-box">
+      Hi [Family Name],<br><br>
+      Thank you so much for reaching out to <strong>[Program Name]</strong> — we would love to learn more about your family and share what makes our program special.<br><br>
+      We currently have availability for <strong>[age group]</strong> children and I would love to set up a tour so you can see the space and meet our team in person.<br><br>
+      <em>Are you available [Day/Date Option 1] at [time] or [Day/Date Option 2] at [time]? I can also work around your schedule — just let me know what works best for you.</em><br><br>
+      Looking forward to hearing from you!<br><br>
+      [Your Name]<br>
+      [Program Name] | [Phone Number]
+    </div>
+    <div class="fg"><label class="fl">Customize this template for my program — my version</label><textarea class="ta" style="min-height:120px;" placeholder="Write your personalized version here. Make it sound like you — warm, professional, and specific to what makes your program different." data-key="ot-t1"></textarea></div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Template 2 — Tour Follow-Up (within 24 hours of the tour)</div>
+    <div class="callout"><div class="cl">The 24-hour rule</div><p>Families make childcare decisions emotionally within 48 hours of a tour — but only if you follow up. This message should be warm and specific — reference something personal you learned about their child or family during the tour.</p></div>
+    <div class="script-box">
+      Hi [Family Name],<br><br>
+      It was so wonderful to meet you and [child's name] today. We absolutely loved having you visit — <em>[add something specific you noticed or discussed, e.g., "It was clear how excited Maya was about the sensory table!"]</em><br><br>
+      We would love to have [child's name] join our family at [Program Name]. If you're ready to move forward, the next step is [enrollment application / registration fee / completing the enrollment packet — whichever applies].<br><br>
+      <strong>I will hold a spot for [child's name] through [date — 3–5 days out].</strong> After that, I will need to offer the opening to the next family on our list.<br><br>
+      Please don't hesitate to reach out with any questions — I am here to make this as easy as possible.<br><br>
+      [Your Name] | [Phone + Email]
+    </div>
+    <div class="fg"><label class="fl">My customized tour follow-up</label><textarea class="ta" style="min-height:100px;" placeholder="Add your program-specific details — your enrollment process, what the 'next step' is, your spot-hold timeframe..." data-key="ot-t2"></textarea></div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Template 3 — 72-Hour Nudge (if no response after follow-up)</div>
+    <div class="script-box">
+      Hi [Family Name],<br><br>
+      Just wanted to check in — I know decisions like this are important and take time. I wanted to let you know that we still have a spot available for [child's name] and I would love to welcome your family to [Program Name].<br><br>
+      <strong>If you have any questions, concerns, or need more information to make your decision, I am happy to hop on a quick call — no pressure at all.</strong><br><br>
+      I'll plan to release the spot by [date] if I don't hear back, but please know the door is open.<br><br>
+      [Your Name] | [Phone]
+    </div>
+    <div class="fg"><label class="fl">My 72-hour nudge — customized</label><textarea class="ta" placeholder="Keep this one short, warm, and low-pressure. The goal is to re-open the conversation — not to pressure." data-key="ot-t3"></textarea></div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Template 4 — Waitlist Activation (when a spot opens)</div>
+    <div class="script-box">
+      Hi [Family Name],<br><br>
+      Great news — a spot has opened at [Program Name] for a <strong>[age group]</strong> child, and your family is at the top of our list!<br><br>
+      We would love to schedule a quick tour for you to see the space and confirm this is the right fit. <em>Are you available [Day/Date] at [time]?</em><br><br>
+      <strong>Please let me know by [date — 48–72 hours]</strong> so I can hold this spot for your family. If I don't hear back, I will need to move to the next family on the list.<br><br>
+      We are so excited about the possibility of [child's name] joining us!<br><br>
+      [Your Name] | [Phone]
+    </div>
+    <div class="fg"><label class="fl">My waitlist activation script — customized</label><textarea class="ta" placeholder="How long do you hold a spot? What is the next step for waitlist families? Build that into your version." data-key="ot-t4"></textarea></div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Template 5 — Current Family Referral Ask</div>
+    <div class="callout"><div class="cl">Your best leads are already enrolled</div><p>Current families who love your program are your most powerful enrollment tool. A personal ask from you or their teacher is worth more than any ad. Do this at least twice a year — at the start of the year and mid-year during your enrollment push.</p></div>
+    <div class="script-box">
+      Hi [Family Name],<br><br>
+      We truly love having [child's name] with us at [Program Name] — watching [him/her/them] grow has been such a joy.<br><br>
+      I'm reaching out because we have a few openings coming up and we always love enrolling families who are referred by our current families. If you know anyone looking for quality care for their little one, we would be so grateful for the referral.<br><br>
+      <strong>As a thank you, we offer [referral bonus — e.g., $50 credit toward your monthly tuition / a gift card / etc.] for every family you refer who enrolls.</strong><br><br>
+      You can simply share our number [Phone] or tell them to mention your name when they reach out. That is all it takes.<br><br>
+      Thank you for being part of our family — it means the world to us.<br><br>
+      [Your Name]
+    </div>
+    <div class="fg"><label class="fl">My referral ask — customized with my incentive</label><textarea class="ta" placeholder="What referral incentive will you offer? A tuition credit? A gift card? A small reward for the child? Name it here and make it consistent." data-key="ot-t5"></textarea></div>
+  </div>
+</div>
+</div>
+
+<!-- RESOURCE 2: SOCIAL CONTENT PLANNER -->
+<div class="panel" id="p1">
+<div class="rc">
+  <div class="rch">
+    <div><div class="rch-eye">Resource 5.2 · Marketing + Enrollment</div><div class="rch-title">Monthly Social Content Planner</div><div class="rch-desc">30 content ideas, a weekly posting structure, and a monthly planning calendar. Show up consistently — not just when you remember.</div></div>
+    <div class="rch-tag">Monthly</div>
+  </div>
+  <div class="rcb">
+    <div class="quote"><p>"You do not have to post every day. You have to post consistently, authentically, and with intention. Three posts a week that mean something beat seven posts that say nothing."</p><div class="qa">— Aliya Johnson-Roberts, AJR Consulting</div></div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Your Content Strategy — Answer These First</div>
+    <div class="fg"><label class="fl">Platforms I am actively posting on</label>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:.35rem;">
+        <label style="display:flex;align-items:center;gap:.4rem;font-size:.85rem;cursor:pointer;"><input type="checkbox" data-key="sc-fb" onchange="save()"> Facebook</label>
+        <label style="display:flex;align-items:center;gap:.4rem;font-size:.85rem;cursor:pointer;"><input type="checkbox" data-key="sc-ig" onchange="save()"> Instagram</label>
+        <label style="display:flex;align-items:center;gap:.4rem;font-size:.85rem;cursor:pointer;"><input type="checkbox" data-key="sc-gg" onchange="save()"> Google Business Profile</label>
+        <label style="display:flex;align-items:center;gap:.4rem;font-size:.85rem;cursor:pointer;"><input type="checkbox" data-key="sc-ng" onchange="save()"> Nextdoor</label>
+      </div>
+    </div>
+    <div class="two"><div class="fg"><label class="fl">My target family (who am I posting for?)</label><textarea class="ta" placeholder="e.g. Working parents of children 0–5 in [my city]. Families looking for quality, culturally-affirming care. First-time parents who need guidance as well as care." data-key="sc-target"></textarea></div><div class="fg"><label class="fl">My content goal right now</label><select class="fi" style="height:auto;" data-key="sc-goal"><option value="">Select your primary goal</option><option>Fill open spots — enrollment is the priority</option><option>Build brand awareness in my community</option><option>Establish credibility + trust with families</option><option>Keep current families engaged and retained</option><option>All of the above</option></select></div></div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Weekly Posting Framework — 3 Posts Per Week</div>
+    <div style="display:flex;flex-direction:column;gap:.5rem;margin-bottom:1.25rem;">
+      <div style="background:var(--pl);border-radius:var(--rs);padding:.85rem;"><div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pd);margin-bottom:.35rem;">Post 1 — Monday: VALUE</div><div style="font-size:.83rem;color:var(--ch);">Teach something. Share a tip, an activity idea, a developmental fact, or a resource that helps families. This builds credibility and keeps families coming back to your page.</div></div>
+      <div style="background:var(--gl);border-radius:var(--rs);padding:.85rem;border:1px solid rgba(208,153,99,.3);"><div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin-bottom:.35rem;">Post 2 — Wednesday: STORY</div><div style="font-size:.83rem;color:var(--ch);">Show your program in action. A photo or video of learning happening (with family consent). A staff spotlight. A child milestone (with permission). Behind the scenes. This builds trust and shows the heart of your program.</div></div>
+      <div style="background:var(--grnl);border-radius:var(--rs);padding:.85rem;border:1px solid rgba(15,110,86,.2);"><div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--grn);margin-bottom:.35rem;">Post 3 — Friday: CALL TO ACTION</div><div style="font-size:.83rem;color:var(--ch);">Ask for something. Schedule a tour. Call for a referral. Announce an opening. Share your waitlist link. Promote an event. This is where enrollment actually happens — every Friday, make the ask.</div></div>
+    </div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">30 Content Ideas — Check Off as You Use Them</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin-bottom:1.25rem;">
+      <div style="background:var(--off);border-radius:var(--rs);"><div id="content-ideas-col1"></div></div>
+      <div style="background:var(--off);border-radius:var(--rs);"><div id="content-ideas-col2"></div></div>
+    </div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Monthly Content Calendar — Plan This Month's Posts</div>
+    <div class="three" style="margin-bottom:1.25rem;">
+      <div class="fg" style="margin:0;"><label class="fl">Planning month</label><input class="fi" type="text" placeholder="e.g. July 2026" data-key="cc-month"></div>
+      <div class="fg" style="margin:0;"><label class="fl">Open spots to fill</label><input class="fi" type="number" placeholder="e.g. 4" data-key="cc-spots"></div>
+      <div class="fg" style="margin:0;"><label class="fl">This month's enrollment CTA</label><input class="fi" type="text" placeholder='e.g. "Tour Tuesday — book this week!"' data-key="cc-cta"></div>
+    </div>
+
+    <div class="content-week">
+      <div class="cw-hdr">Week 1 <span class="cw-badge" style="background:var(--pl);color:var(--pd);">Value · Story · CTA</span></div>
+      <div class="cw-posts">
+        <div class="cw-post"><div class="cw-day">Mon (Value)</div><textarea class="ta" style="min-height:38px;" placeholder="Post idea or caption..." data-key="cw-1m"></textarea></div>
+        <div class="cw-post"><div class="cw-day">Wed (Story)</div><textarea class="ta" style="min-height:38px;" placeholder="Post idea or photo..." data-key="cw-1w"></textarea></div>
+        <div class="cw-post"><div class="cw-day">Fri (CTA)</div><textarea class="ta" style="min-height:38px;" placeholder="The ask this week..." data-key="cw-1f"></textarea></div>
+      </div>
+    </div>
+    <div class="content-week">
+      <div class="cw-hdr">Week 2 <span class="cw-badge" style="background:var(--gl);color:var(--gd);">Value · Story · CTA</span></div>
+      <div class="cw-posts">
+        <div class="cw-post"><div class="cw-day">Mon (Value)</div><textarea class="ta" style="min-height:38px;" placeholder="Post idea or caption..." data-key="cw-2m"></textarea></div>
+        <div class="cw-post"><div class="cw-day">Wed (Story)</div><textarea class="ta" style="min-height:38px;" placeholder="Post idea or photo..." data-key="cw-2w"></textarea></div>
+        <div class="cw-post"><div class="cw-day">Fri (CTA)</div><textarea class="ta" style="min-height:38px;" placeholder="The ask this week..." data-key="cw-2f"></textarea></div>
+      </div>
+    </div>
+    <div class="content-week">
+      <div class="cw-hdr">Week 3 <span class="cw-badge" style="background:var(--grnl);color:var(--grn);">Value · Story · CTA</span></div>
+      <div class="cw-posts">
+        <div class="cw-post"><div class="cw-day">Mon (Value)</div><textarea class="ta" style="min-height:38px;" placeholder="Post idea or caption..." data-key="cw-3m"></textarea></div>
+        <div class="cw-post"><div class="cw-day">Wed (Story)</div><textarea class="ta" style="min-height:38px;" placeholder="Post idea or photo..." data-key="cw-3w"></textarea></div>
+        <div class="cw-post"><div class="cw-day">Fri (CTA)</div><textarea class="ta" style="min-height:38px;" placeholder="The ask this week..." data-key="cw-3f"></textarea></div>
+      </div>
+    </div>
+    <div class="content-week">
+      <div class="cw-hdr">Week 4 <span class="cw-badge" style="background:var(--redl);color:var(--red);">Value · Story · CTA</span></div>
+      <div class="cw-posts">
+        <div class="cw-post"><div class="cw-day">Mon (Value)</div><textarea class="ta" style="min-height:38px;" placeholder="Post idea or caption..." data-key="cw-4m"></textarea></div>
+        <div class="cw-post"><div class="cw-day">Wed (Story)</div><textarea class="ta" style="min-height:38px;" placeholder="Post idea or photo..." data-key="cw-4w"></textarea></div>
+        <div class="cw-post"><div class="cw-day">Fri (CTA)</div><textarea class="ta" style="min-height:38px;" placeholder="The ask this week..." data-key="cw-4f"></textarea></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- RESOURCE 3: ENROLLMENT FUNNEL TRACKER -->
+<div class="panel" id="p2">
+<div class="rc">
+  <div class="rch">
+    <div><div class="rch-eye">Resource 5.3 · Marketing + Enrollment</div><div class="rch-title">Enrollment Funnel Tracker</div><div class="rch-desc">Track every family from first inquiry to enrolled. Know where your leads are dropping and fix the leak before it costs you another enrollment.</div></div>
+    <div class="rch-tag">Weekly</div>
+  </div>
+  <div class="rcb">
+    <div class="quote"><p>"The family who never got a follow-up call did not choose another program because it was better. They chose it because that program called. Your follow-up system is your enrollment system."</p><div class="qa">— Aliya Johnson-Roberts, AJR Consulting</div></div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Your Enrollment Funnel — Benchmarks</div>
+    <div class="funnel-step"><div class="fs-label">New Inquiries</div><div class="fs-body">Total families who contacted your program this month</div><div class="fs-metric">Your #: <input type="number" style="width:55px;border:none;border-bottom:1px solid var(--gd);background:transparent;font-weight:700;color:var(--gd);text-align:center;outline:none;" data-key="ef-inquiries" oninput="calcFunnel()"></div></div>
+    <div class="funnel-step"><div class="fs-label">Tours Scheduled</div><div class="fs-body">Of those inquiries, how many scheduled a tour? <em style="color:var(--gr);">Benchmark: 57–60%</em></div><div class="fs-metric">Your #: <input type="number" style="width:55px;border:none;border-bottom:1px solid var(--gd);background:transparent;font-weight:700;color:var(--gd);text-align:center;outline:none;" data-key="ef-tours-sched" oninput="calcFunnel()"></div></div>
+    <div class="funnel-step"><div class="fs-label">Tours Completed</div><div class="fs-body">Of tours scheduled, how many actually showed up? <em style="color:var(--gr);">Benchmark: 72–74%</em></div><div class="fs-metric">Your #: <input type="number" style="width:55px;border:none;border-bottom:1px solid var(--gd);background:transparent;font-weight:700;color:var(--gd);text-align:center;outline:none;" data-key="ef-tours-comp" oninput="calcFunnel()"></div></div>
+    <div class="funnel-step"><div class="fs-label">Applications</div><div class="fs-body">Of completed tours, how many submitted an application or registration? <em style="color:var(--gr);">Benchmark: 39–41%</em></div><div class="fs-metric">Your #: <input type="number" style="width:55px;border:none;border-bottom:1px solid var(--gd);background:transparent;font-weight:700;color:var(--gd);text-align:center;outline:none;" data-key="ef-apps" oninput="calcFunnel()"></div></div>
+    <div class="funnel-step" style="margin-bottom:1.25rem;"><div class="fs-label">Enrolled</div><div class="fs-body">Of applications, how many completed enrollment and started? <em style="color:var(--gr);">Goal: 85%+</em></div><div class="fs-metric">Your #: <input type="number" style="width:55px;border:none;border-bottom:1px solid var(--gd);background:transparent;font-weight:700;color:var(--gd);text-align:center;outline:none;" data-key="ef-enrolled" oninput="calcFunnel()"></div></div>
+
+    <div style="background:var(--pd);border-radius:var(--rs);padding:1rem 1.25rem;margin-bottom:1.25rem;">
+      <div style="font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:.65rem;">Your Conversion Rates This Month</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:.65rem;">
+        <div style="text-align:center;"><div style="font-size:.62rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Inquiry→Tour</div><div style="font-family:var(--fd);font-size:1.3rem;color:var(--g);" id="ef-r1">—</div></div>
+        <div style="text-align:center;"><div style="font-size:.62rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Tour Show Rate</div><div style="font-family:var(--fd);font-size:1.3rem;color:var(--g);" id="ef-r2">—</div></div>
+        <div style="text-align:center;"><div style="font-size:.62rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Tour→Enroll</div><div style="font-family:var(--fd);font-size:1.3rem;color:var(--g);" id="ef-r3">—</div></div>
+        <div style="text-align:center;"><div style="font-size:.62rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Overall Rate</div><div style="font-family:var(--fd);font-size:1.3rem;color:var(--g);" id="ef-r4">—</div></div>
+      </div>
+    </div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Leak Analysis — Where Are Families Dropping?</div>
+    <div class="fg"><label class="fl">My biggest drop-off point in the funnel right now</label>
+      <select class="fi" data-key="ef-leak">
+        <option value="">Select the biggest leak</option>
+        <option>Top of funnel — not enough inquiries coming in</option>
+        <option>Inquiry → Tour — families aren't scheduling tours</option>
+        <option>Tour → Show rate — families schedule but don't show up</option>
+        <option>Tour → Application — families tour but don't move forward</option>
+        <option>Application → Enrolled — families apply but don't complete enrollment</option>
+      </select>
+    </div>
+    <div class="fg"><label class="fl">What I believe is causing that drop-off</label><textarea class="ta" placeholder="Be specific. Is it response time? No-show rate? Price? A competing program? Your follow-up system? Name the real cause." data-key="ef-cause"></textarea></div>
+    <div class="fg"><label class="fl">The one thing I will do this week to improve that conversion rate</label><textarea class="ta" placeholder="Specific action. e.g. 'I will implement the 24-hour tour follow-up script from Section 5.1 for every tour we complete starting this Monday.'" data-key="ef-action"></textarea></div>
+
+    <div class="lav" style="margin:0 -1.5rem 1.25rem;padding-left:1.5rem;">Active Pipeline — Families Currently in My Funnel</div>
+    <div class="callout"><div class="cl">Use this section weekly</div><p>Every Friday, review this list. Who needs a follow-up call? Who has been waiting too long? Who do you need to let go of to make room for a new inquiry? A clean pipeline is an active pipeline.</p></div>
+    <div class="fg"><label class="fl">Families I toured this week — names and status</label><textarea class="ta" style="min-height:70px;" placeholder="Family name | Child age | Tour date | Follow-up sent? | Next step&#10;Example: Johnson family | 18 months | July 7 | Yes — awaiting response | Check in July 10" data-key="ef-pipeline"></textarea></div>
+    <div class="fg"><label class="fl">Families on my waitlist — names and age group</label><textarea class="ta" placeholder="Keep this current. When a spot opens, you need this list ready immediately." data-key="ef-waitlist"></textarea></div>
+    <div class="fg"><label class="fl">Spots currently open by age group</label><textarea class="ta" placeholder="e.g. Infants (0–12 months): 2 spots. Toddlers (12–24 months): 1 spot. Preschool (3–4): 0 spots." data-key="ef-openspots"></textarea></div>
+  </div>
+</div>
+</div>
+
+</main>
+<footer>CEO Table Membership · Resource Library · Section 05 · <a href="https://consultingwithajr.com">consultingwithajr.com</a> · © 2026 AJR Consulting</footer>
+<div class="toast" id="toast">✓ Progress saved</div>
+
+<script>
+const CONTENT_IDEAS = [
+  '🌟 "A day in our classroom" photo or video',
+  '📚 Age-appropriate book recommendation for parents',
+  '🎨 Simple at-home activity families can do this weekend',
+  '👩‍🏫 Staff spotlight — meet our team',
+  '🏆 Child milestone celebration (with permission)',
+  '📣 Open enrollment announcement + CTA',
+  '💬 Parent testimonial or review (real, with permission)',
+  '🎉 Program milestone or anniversary',
+  '🍎 Nutrition tip or healthy snack idea',
+  '🔒 "Why licensing and accreditation matter" education post',
+  '📸 Before + after room transformation photo',
+  '🌍 How your program celebrates diversity and culture',
+  '📊 Fun fact about early childhood development',
+  '❓ FAQ post — "How do I know if my child is ready for preschool?"',
+  '💡 What parents should ask when touring a childcare program',
+  '🧠 "Did you know?" brain development fact for 0–5 year olds',
+  '🎤 Quote from a teacher about why they do this work',
+  '📋 Your STARS or quality rating and what it means for families',
+  '🗓 Upcoming event or program highlight',
+  '🔔 Waitlist update — "We have a few spots opening soon!"',
+  '🤝 Community partnership highlight',
+  '👶 "What a great first day looks like" for new families',
+  '📷 Classroom environment tour (short video walkthrough)',
+  '🎓 Staff professional development — "We just completed..."',
+  '🌱 How your curriculum supports school readiness',
+  '💰 "Did you know? Childcare assistance may be available to your family"',
+  '🏅 Program award, recognition, or certification',
+  '🧸 End of year or season recap and highlights',
+  '📞 "Call us this week — spots filling fast" urgency CTA',
+  '💌 Personal note from the director to the community',
+];
+
+function buildContentIdeas(){
+  const half=Math.ceil(CONTENT_IDEAS.length/2);
+  const col1=document.getElementById('content-ideas-col1');
+  const col2=document.getElementById('content-ideas-col2');
+  CONTENT_IDEAS.forEach((idea,i)=>{
+    const col = i < half ? col1 : col2;
+    const div=document.createElement('div');
+    div.style.cssText='display:flex;align-items:flex-start;gap:.5rem;padding:.45rem .65rem;border-bottom:1px solid var(--lgt);';
+    div.innerHTML=`<input type="checkbox" id="ci${i}" data-key="ci${i}" onchange="save()" style="accent-color:var(--p);margin-top:3px;flex-shrink:0;"><label for="ci${i}" style="font-size:.78rem;line-height:1.4;cursor:pointer;color:var(--ch);">${idea}</label>`;
+    col.appendChild(div);
+  });
+}
+
+function calcFunnel(){
+  const inq=+document.querySelector('[data-key="ef-inquiries"]')?.value||0;
+  const ts=+document.querySelector('[data-key="ef-tours-sched"]')?.value||0;
+  const tc=+document.querySelector('[data-key="ef-tours-comp"]')?.value||0;
+  const app=+document.querySelector('[data-key="ef-apps"]')?.value||0;
+  const enr=+document.querySelector('[data-key="ef-enrolled"]')?.value||0;
+  const pct=n=>n>0?Math.round(n*100)+'%':'—';
+  document.getElementById('ef-r1').textContent=inq>0?pct(ts/inq):'—';
+  document.getElementById('ef-r2').textContent=ts>0?pct(tc/ts):'—';
+  document.getElementById('ef-r3').textContent=tc>0?pct(enr/tc):'—';
+  document.getElementById('ef-r4').textContent=inq>0?pct(enr/inq):'—';
+  save();
+}
+
+function show(i){
+  document.querySelectorAll('.panel').forEach((p,n)=>p.classList.toggle('active',n===i));
+  document.querySelectorAll('.nav-tab').forEach((t,n)=>t.classList.toggle('active',n===i));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function updateProg(){
+  const keys=['ot-t1','cw-1m','ef-action'];
+  let done=keys.filter(k=>{const el=document.querySelector(`[data-key="${k}"]`);return el&&el.value.trim();}).length;
+  const pct=Math.round(done/3*100);
+  document.getElementById('op-fill').style.width=pct+'%';
+  document.getElementById('op-count').textContent=done+' of 3 resources';
+  document.getElementById('hdr-pct').textContent=pct+'%';
+}
+let st;
+function save(){
+  clearTimeout(st);st=setTimeout(()=>{
+    const s={};
+    document.querySelectorAll('[data-key]').forEach(el=>{
+      if(el.type==='checkbox') s[el.dataset.key]=el.checked;
+      else s[el.dataset.key]=el.value;
+    });
+    localStorage.setItem('ajr-s05',JSON.stringify(s));
+    const t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800);
+    updateProg();
+  },500);
+}
+function load(){
+  try{
+    const s=JSON.parse(localStorage.getItem('ajr-s05')||'{}');
+    Object.entries(s).forEach(([k,v])=>{
+      const el=document.querySelector(`[data-key="${k}"]`);
+      if(!el)return;
+      if(el.type==='checkbox') el.checked=v; else el.value=v;
+    });
+    updateProg();
+  }catch(e){}
+}
+document.querySelectorAll('[data-key]').forEach(el=>el.addEventListener(el.type==='checkbox'?'change':'input',save));
+buildContentIdeas();load();
+</script>
+</body>
+</html>
